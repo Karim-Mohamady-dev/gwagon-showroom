@@ -1,1 +1,262 @@
-{"build":{"complete":"Build complete. The G-Wagon is ready.","eyebrow":"The Build","hint":"Scroll slowly — the car assembles as you go.","progress":"Build progress","replay":"Replay build","stages":{"body":{"desc":"The boxy steel body drops onto the frame.","name":"Body"},"chassis":{"desc":"Ladder frame and platform, lit from below.","name":"Chassis"},"grille":{"desc":"The upright grille and front bumper fit in.","name":"Grille"},"lights":{"desc":"Round headlights and indicators switch on.","name":"Lights"},"roofrack":{"desc":"Roof rack and rails finish the silhouette.","name":"Roof rack"},"wheels":{"desc":"Big off-road wheels and the rear spare.","name":"Wheels"}},"subtitle":"Keep scrolling. Every step of the scroll adds the next part of the car. The checklist ticks off as each stage completes.","title":"Piece by piece."},"colors":{"black":"Black","eyebrow":"Colour","graphite":"Graphite","selected":"Selected","silver":"Silver","subtitle":"The car in the build and in the hero changes colour live.","title":"Pick your colour."},"footer":{"credit":"Original rebuild from a video description. Not affiliated with Mercedes-Benz or the G-Class brand.","demo":"Demo showroom — no real reservations or sales.","rights":"Built as a scroll-driven demo."},"header":{"brand":"G-CLASS","brandSub":"Showroom","langName":"عربي","navBuild":"The Build","navReserve":"Reserve","navSpecs":"Specs","navTrims":"Trims"},"hero":{"badge":"Demo showroom","ctaBuild":"Watch it build","ctaReserve":"Reserve yours","eyebrow":"Scroll-driven showroom","scroll":"Scroll to build","subtitle":"Scroll down and watch a G-Wagon build itself piece by piece — chassis, body, wheels, lights, grille and roof rack — on a lit platform, in the dark.","titleA":"G-CLASS","titleB":"The icon, built before your eyes."},"reserve":{"cancel":"Cancel","contactLabel":"Phone or email","contactPh":"e.g. +20 100 000 0000 or you@example.com","dateLabel":"Preferred date","demoNote":"Demo only — no real reservation or sale.","errors":{"contactInvalid":"Please enter a valid phone number or email address.","contactRequired":"Please enter a phone number or email.","datePast":"Please choose a date in the future.","dateRequired":"Please choose a preferred date.","nameRequired":"Please enter your full name."},"nameLabel":"Full name","namePh":"Your full name","submit":"Confirm reservation","subtitle":"Leave your details and a preferred date. This is a demo — no real reservation is made and no payment is taken.","success":{"dateLabel":"Preferred date","done":"Done","nameLabel":"Name","newReservation":"Make another reservation","refLabel":"Demo reference","subtitle":"Thank you. This is a demo confirmation only. No real reservation has been made.","title":"Reservation received — demo","trimLabel":"Trim"},"title":"Reserve your G-Wagon","trimLabel":"Trim"},"specs":{"accelLabel":"0–100 km/h","accelUnit":"s","engineLabel":"Engine","eyebrow":"Specs","hpLabel":"Horsepower","hpUnit":"hp","note":"Demo figures for illustration only.","priceLabel":"Price from","subtitle":"Figures for the trim you have selected. Change the trim below and these numbers update.","title":"Numbers that mean business.","topLabel":"Top speed","topUnit":"km/h"},"trims":{"amg63":{"f1":"4.0L V8 biturbo AMG","f2":"AMG Performance 4MATIC","f3":"AMG sports exhaust","name":"AMG G 63","tagline":"The flagship — handcrafted AMG V8 thunder."},"eyebrow":"Trims","g450d":{"f1":"3.0L inline-6 diesel","f2":"9-speed automatic","f3":"All-wheel drive with low range","name":"G 450d","tagline":"The diesel workhorse — torque, range and calm."},"g500":{"f1":"4.0L V8 biturbo petrol","f2":"9-speed automatic","f3":"Adaptive suspension","name":"G 500","tagline":"The V8 classic — smooth, strong and quiet."},"priceFrom":"From","select":"Select trim","selected":"Selected","subtitle":"Three trims, three characters. Selecting a trim updates the price and specs above.","title":"Choose your G."}}
+{
+  "nav": {
+    "product": "The build",
+    "features": "Numbers",
+    "how": "Viewing",
+    "pricing": "Trims",
+    "faq": "FAQ",
+    "cta": "Book a viewing",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Demo showroom · 2026 model year",
+    "title": "Watch a G-Wagon build itself",
+    "subtitle": "Pick a trim and the build assembles panel by panel: the ladder frame, the three lockers, the doors that still close with a thud. The numbers under it are the real ones, including the waiting list.",
+    "proof": "3 trims · 4.0 V8 · 14-month wait on a factory order",
+    "trust": "A demo showroom, not a dealer",
+    "photoAlt": "A boxy off-road SUV in a showroom",
+    "caption": "Build 0412, G 63, obsidian black"
+  },
+  "panel": {
+    "label": "The build",
+    "note": "Every trim keeps the ladder frame, the three differential locks and the door sound.",
+    "items": [
+      {
+        "name": "Ladder frame",
+        "meta": "Steel, 2.9m wheelbase, 241mm clearance",
+        "value": "Step 1"
+      },
+      {
+        "name": "Three lockers",
+        "meta": "Centre, rear, front · engaged in that order",
+        "value": "Step 2"
+      },
+      {
+        "name": "Body panels",
+        "meta": "Steel doors, aluminium hood, 5 coats",
+        "value": "Step 3"
+      },
+      {
+        "name": "Wheels",
+        "meta": "21in on the 63 · 18in on the 450",
+        "value": "Step 4"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "585",
+        "label": "hp in the G 63, 4.0 twin-turbo V8"
+      },
+      {
+        "value": "4.5s",
+        "label": "0 to 100 km/h, in a 2.5-tonne box"
+      },
+      {
+        "value": "241",
+        "label": "mm of ground clearance"
+      },
+      {
+        "value": "14",
+        "label": "months wait on a factory order"
+      }
+    ],
+    "note": "Figures from the manufacturer's sheet for the 2026 model year."
+  },
+  "problem": {
+    "eyebrow": "Why this showroom",
+    "title": "A car page that hides the wait and the price",
+    "text": "Most showroom pages show a photograph and a monthly payment. Nobody tells you the wait, the options that are actually available, or what the thing weighs.",
+    "items": [
+      {
+        "title": "The real wait",
+        "text": "Fourteen months on a factory order this quarter, shown on the trim card, not discovered at the deposit."
+      },
+      {
+        "title": "The build, in order",
+        "text": "Frame, lockers, panels, wheels. The same order the factory uses, so you know what you are paying for."
+      },
+      {
+        "title": "Numbers with sources",
+        "text": "Power, torque, clearance and weight, each from the manufacturer's sheet for this model year."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Numbers",
+    "title": "What the numbers are",
+    "items": [
+      {
+        "title": "Engine",
+        "text": "4.0 twin-turbo V8, 585hp, 850Nm, nine-speed automatic, permanent four-wheel drive."
+      },
+      {
+        "title": "Lockers",
+        "text": "Three differential locks, engaged centre, rear, then front. The order matters and the car enforces it."
+      },
+      {
+        "title": "Clearance",
+        "text": "241mm, 700mm wading depth, 31° approach and 30° departure on the standard tyres."
+      },
+      {
+        "title": "Weight",
+        "text": "2,485kg kerb. It is why the brakes are 400mm discs and the tyres are load-rated."
+      },
+      {
+        "title": "Inside",
+        "text": "Five seats, 640 litres behind the rear bench, and a boot floor you can hose out."
+      },
+      {
+        "title": "Options that exist",
+        "text": "Only the ones a dealer can actually order this quarter are listed, with the price of each."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Viewing",
+    "title": "How a viewing works",
+    "items": [
+      {
+        "title": "Pick a trim and a slot",
+        "text": "Three trims, four slots a day. The showroom is a demo, so the slot is a walkthrough, not a test drive."
+      },
+      {
+        "title": "Walk the build",
+        "text": "Twenty minutes on the frame, the lockers and the doors, and the numbers behind each one."
+      },
+      {
+        "title": "Take the sheet away",
+        "text": "A one-page PDF with the trim, the options, the wait and the total, with no monthly payment hiding the price."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Visitors",
+    "title": "What visitors say",
+    "items": [
+      {
+        "quote": "The only page I have seen that puts the fourteen-month wait on the trim card. I would rather know that before I fall in love with the build.",
+        "name": "Sherif Amin",
+        "role": "Visited the demo",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "The locker sequence and the wading depth are the two things I actually wanted to know, and both were on one screen.",
+        "name": "Dina Wagih",
+        "role": "Off-road driver",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Trims",
+    "title": "Three trims",
+    "subtitle": "Prices are for the 2026 model year before local taxes. The wait is this quarter's.",
+    "monthly": "Price",
+    "yearly": "Wait",
+    "yearlyNote": "Factory order",
+    "note": "Prices in USD, before local taxes.",
+    "popular": "Most orders",
+    "tiers": [
+      {
+        "name": "G 450 d",
+        "desc": "3.0 diesel, 18in wheels",
+        "priceMonthly": "$148,000",
+        "priceYearly": "11 months",
+        "period": "before tax",
+        "features": [
+          "367hp diesel",
+          "Three lockers",
+          "18in wheels",
+          "Wading 700mm"
+        ],
+        "cta": "Book a viewing"
+      },
+      {
+        "name": "G 63",
+        "desc": "4.0 V8, 21in wheels",
+        "priceMonthly": "$186,000",
+        "priceYearly": "14 months",
+        "period": "before tax",
+        "features": [
+          "585hp V8",
+          "Three lockers",
+          "21in wheels",
+          "Sport exhaust"
+        ],
+        "cta": "Book a viewing"
+      },
+      {
+        "name": "G 63 Edition",
+        "desc": "Limited colour, carbon trim",
+        "priceMonthly": "$214,000",
+        "priceYearly": "18 months",
+        "period": "before tax",
+        "features": [
+          "585hp V8",
+          "Carbon trim",
+          "Exclusive paint",
+          "Numbered build"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you book",
+    "items": [
+      {
+        "q": "Is this a real dealer?",
+        "a": "No, it is a demo showroom. The build walkthrough is real content, but nothing here takes a deposit."
+      },
+      {
+        "q": "Why is the wait so long?",
+        "a": "Factory allocation. Fourteen months is this quarter's figure for a G 63 order, and it moves with allocation."
+      },
+      {
+        "q": "Can I order a specific colour?",
+        "a": "The option list shows what is orderable this quarter. Anything outside it is a special request with its own wait."
+      }
+    ]
+  },
+  "final": {
+    "title": "Book a viewing",
+    "text": "Twenty minutes on the frame, the lockers and the doors, and a sheet with the real wait.",
+    "cta": "Book a viewing",
+    "note": "Demo showroom · No deposits · Four slots a day",
+    "photoAlt": "The rear door of a boxy SUV in a showroom"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Book a viewing",
+    "errorRequired": "Enter your email to book a viewing.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. Your viewing slot options are on their way.",
+    "privacyNote": "We use your email only for the viewing slot."
+  },
+  "footer": {
+    "tagline": "A demo showroom where the build assembles panel by panel and the waiting list is on the card.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. This showroom keeps your email for the viewing slot only.",
+    "termsText": "This is a demo terms notice. Nothing on this page takes a deposit or creates an order."
+  },
+  "cookie": {
+    "text": "We use cookies to remember the trim you were looking at.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Demo showroom",
+    "backTop": "Back to top"
+  }
+}
